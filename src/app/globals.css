@@ -1,0 +1,52 @@
+/* ===== TAILWIND ===== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== VARIÁVEIS ===== */
+:root {
+  /* cores */
+  --prim-light: #000000;
+  --second: #25AB75;
+  --white: #fff;
+  --grey: #818181;
+  --almostblack: #121212;
+
+}
+
+/* ===== BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-lufga), sans-serif;
+  background-color: #000000;
+  color: var(--black);
+  height: 5000px;
+}
+
+/* ===== CLASSES DE FONTE ===== */
+.font-lufga {
+  font-family: var(--font-lufga), sans-serif;
+}
+
+/* ===== IMAGEM ===== */
+.hero-image:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 90%;
+  height: 78%;
+  z-index: 0;
+  border-radius: 125px 30px 30px 30px;
+}
